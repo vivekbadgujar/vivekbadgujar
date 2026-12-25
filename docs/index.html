@@ -7,9 +7,9 @@ button[data-on] span{opacity:1}button[data-on]{z-index:3}.cards{display:grid;gri
 @media(prefers-reduced-motion:reduce){button svg,.card:hover,.card:focus-visible,.card:active{transform:none;transition:none}button span{bottom:100%}}
 </style></head><body><main>
 <nav><strong>&lt;VB /&gt;</strong><a href="#projects">Projects</a><a href="https://github.com/vivekbadgujar">GitHub ↗</a><a href="https://www.linkedin.com/in/vivek-badgujar/">LinkedIn ↗</a></nav>
-<header><img src="developer.svg" alt="Vivek Badgujar · Software Developer · GameOn Founder · Ahmedabad, India"></header>
+<header><a href="mailto:vivekbadgujar321@gmail.com" aria-label="Email Vivek Badgujar at vivekbadgujar321@gmail.com"><img src="roles.svg" alt="Vivek Badgujar · Software Developer · GameOn Founder · Ahmedabad, India"></a></header>
 <section><h2>About me</h2><p>I'm Vivek, a final-year Computer Science student at Indus University and the founder of GameOn Esports. I build full-stack applications and use Python to explore data and machine learning.</p><p>My favourite part of building software is figuring out what someone needs in the moment. For a BGMI squad about to play, that means finding their slot and room details in seconds. For my family's finance consultancy, it means having EMI calculations and documents in one place.</p></section>
-<section><div class="row"><h2>My toolkit</h2><span>Hover or tap to explore</span></div>
+<section id="toolkit" style="scroll-margin-top:100px"><div class="row"><h2>My toolkit</h2><span>Hover, tap or use the arrow keys</span></div>
 <div class="dock" aria-label="Developer tools"><button type="button" aria-label="Python"><span>Python</span><svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" fill="none" viewBox="0 0 256 256"><rect width="256" height="256" fill="#242938" rx="60"/><path fill="url(#t0_paint0_linear_2_47)" d="M127.279 29C76.5066 29 79.6772 51.018 79.6772 51.018L79.7338 73.8284H128.185V80.6772H60.4893C60.4893 80.6772 28 76.9926 28 128.222C28 179.452 56.3573 177.636 56.3573 177.636H73.2812V153.863C73.2812 153.863 72.369 125.506 101.186 125.506H149.24C149.24 125.506 176.239 125.942 176.239 99.4123V55.5461C176.239 55.5461 180.338 29 127.279 29ZM100.563 44.339C105.384 44.339 109.28 48.2351 109.28 53.0556C109.28 57.8761 105.384 61.7723 100.563 61.7723C95.7426 61.7723 91.8465 57.8761 91.8465 53.0556C91.8465 48.2351 95.7426 44.339 100.563 44.339Z"/><path fill="url(#t0_paint1_linear_2_47)" d="M128.721 227.958C179.493 227.958 176.323 205.941 176.323 205.941L176.266 183.13H127.815V176.281H195.511C195.511 176.281 228 179.966 228 128.736C228 77.5062 199.643 79.323 199.643 79.323H182.719V103.096C182.719 103.096 183.631 131.453 154.814 131.453H106.76C106.76 131.453 79.7607 131.016 79.7607 157.546V201.412C79.7607 201.412 75.6615 227.958 128.721 227.958ZM155.437 212.619C150.616 212.619 146.72 208.723 146.72 203.903C146.72 199.082 150.616 195.186 155.437 195.186C160.257 195.186 164.154 199.082 164.154 203.903C164.154 208.723 160.257 212.619 155.437 212.619Z"/><defs><linearGradient id="t0_paint0_linear_2_47" x1="47.22" x2="146.333" y1="46.896" y2="145.02" gradientUnits="userSpaceOnUse"><stop stop-color="#387EB8"/><stop offset="1" stop-color="#366994"/></linearGradient><linearGradient id="t0_paint1_linear_2_47" x1="108.056" x2="214.492" y1="109.905" y2="210.522" gradientUnits="userSpaceOnUse"><stop stop-color="#FFE052"/><stop offset="1" stop-color="#FFC331"/></linearGradient></defs></svg></button>
 <button type="button" aria-label="JavaScript"><span>JavaScript</span><svg width="256" height="256" viewBox="0 0 256 256" fill="none" xmlns="http://www.w3.org/2000/svg">
 <rect width="256" height="256" rx="60" fill="#F0DB4F"/>
@@ -76,4 +76,13 @@ dock.addEventListener('pointerleave',e=>{if(e.pointerType!=='touch')reset()})
 dock.addEventListener('focusout',reset);
 items.forEach(b=>{b.onfocus=b.onclick=()=>center(b)})
 document.addEventListener('pointerdown',e=>{if(!dock.contains(e.target))reset()})
+dock.addEventListener('keydown',e=>{
+ const start=items.indexOf(e.target);
+ if(start<0)return;
+ const cols=getComputedStyle(dock).gridTemplateColumns.split(' ').length;
+ const step={ArrowLeft:-1,ArrowRight:1,ArrowUp:-cols,ArrowDown:cols}[e.key];
+ if(!step)return;
+ e.preventDefault();
+ items[(start+step+items.length)%items.length].focus()
+})
 </script></body></html>

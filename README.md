@@ -1,6 +1,6 @@
-[![Vivek Badgujar · Software Developer and GameOn Founder](./docs/developer.svg)](https://vivekbadgujar.github.io/vivekbadgujar/)
+[![Vivek Badgujar · Software Developer and GameOn Founder · vivekbadgujar321@gmail.com](./docs/roles.svg)](https://vivekbadgujar.github.io/vivekbadgujar/)
 
-<p align="center"><a href="https://vivekbadgujar.github.io/vivekbadgujar/"><strong>Interactive portfolio ↗</strong></a>　 · 　<a href="https://www.linkedin.com/in/vivek-badgujar/">LinkedIn</a>　 · 　<a href="https://github.com/vivekbadgujar?tab=repositories">Repositories</a></p>
+<p align="center"><a href="https://vivekbadgujar.github.io/vivekbadgujar/"><strong>Interactive portfolio ↗</strong></a>　 · 　<a href="https://www.linkedin.com/in/vivek-badgujar/">LinkedIn</a>　 · 　<a href="mailto:vivekbadgujar321@gmail.com">Email</a>　 · 　<a href="https://github.com/vivekbadgujar?tab=repositories">Repositories</a></p>
 
 ### About me
 
@@ -8,9 +8,9 @@ I'm Vivek, a final-year Computer Science student at **Indus University** and the
 
 I like starting with a specific problem. On GameOn, it's getting a squad from registration to the right tournament room on time. For my family's finance consultancy, it was keeping EMI calculations, expenses and documents in one place.
 
-### My toolkit
+### My toolkit　[Try the interactive dock ↗](https://vivekbadgujar.github.io/vivekbadgujar/#toolkit)
 
-[![Python, JavaScript, TypeScript, React, Next.js, Node.js, Express, MongoDB, MySQL, Git, Firebase and Postman](./docs/dock.svg)](https://vivekbadgujar.github.io/vivekbadgujar/)
+[![Python, JavaScript, TypeScript, React, Next.js, Node.js, Express, MongoDB, MySQL, Git, Firebase and Postman](./docs/toolkit.svg)](https://vivekbadgujar.github.io/vivekbadgujar/#toolkit)
 
 ### Selected projects
 
