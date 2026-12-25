@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="448" height="256" viewBox="61 0 422 241" preserveAspectRatio="xMidYMid slice"><title>Core Inventory</title>
+<style>@keyframes scale{to{transform:scaleY(.5)}}@media(prefers-reduced-motion:no-preference){.bar{transform-origin:0 194px;animation:scale 2s ease-in-out alternate infinite}}</style>
+<style>
+@keyframes sort{0%,100%{transform:translate(-66px,0)}25%{transform:translate(-66px,-25px)}50%{transform:translate(66px,-25px)}75%{transform:translate(66px,0)}}
+@keyframes scan{to{transform:translateY(155px)}}
+@media(prefers-reduced-motion:no-preference){.parcel{animation:sort 3s ease-in-out infinite}.laser{animation:scan 1.5s ease-in-out infinite alternate}}
+</style><defs><linearGradient id="d" x2="0" y2="1"><stop stop-color="#522c41"/><stop offset="1" stop-color="#10132a"/></linearGradient></defs>
+<rect width="544" height="344" rx="21" fill="url(#d)"/>
+<g fill="none" stroke="#fff" opacity=".09"><ellipse cx="272" cy="128" rx="133" ry="45"/><ellipse cx="272" cy="128" rx="156" ry="56"/><ellipse cx="272" cy="128" rx="179" ry="67"/><ellipse cx="272" cy="128" rx="202" ry="78"/><ellipse cx="272" cy="128" rx="225" ry="89"/><ellipse cx="272" cy="128" rx="248" ry="100"/><ellipse cx="272" cy="128" rx="271" ry="111"/></g>
+<defs><g id="box"><path d="M0 0l57-27 57 27-57 28Z" fill="#ffe0ae"/><path d="M0 0l57 28v61L0 59Z" fill="#ffab77"/><path d="M114 0L57 28v61l57-30Z" fill="#d86e56"/><path d="M26-12l57 28v24" fill="none" stroke="#864359" stroke-width="11"/></g></defs><use href="#box" x="153" y="126"/><use href="#box" x="277" y="126"/><g class="parcel"><use href="#box" x="215" y="58"/></g><path class="laser" d="M131 46H413" stroke="#fff0b4" stroke-width="4" stroke-linecap="round"/>
+</svg>

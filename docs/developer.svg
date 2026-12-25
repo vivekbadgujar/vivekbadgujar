@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="392" viewBox="0 0 1200 392">
+<title>Vivek Badgujar · Software Developer · GameOn Founder</title>
+<defs>
+<linearGradient id="bg" x2="1" y2=".3"><stop stop-color="#090f21"/><stop offset="1" stop-color="#19153d"/></linearGradient>
+<linearGradient id="ice"><stop stop-color="#67edfb"/><stop offset=".98" stop-color="#bd95ff"/></linearGradient>
+<radialGradient id="glow"><stop stop-color="#5f48d3" stop-opacity=".88"/><stop offset="1" stop-color="#503dca" stop-opacity="0"/></radialGradient>
+<pattern id="grid" width="46" height="46" patternUnits="userSpaceOnUse" patternTransform="skewY(-14)"><path d="M0 46V0H46" fill="none" stroke="#988aff" stroke-width="1.6" opacity=".23"/></pattern>
+<clipPath id="frame"><rect width="1200" height="392" rx="24"/></clipPath>
+</defs>
+<style>
+@keyframes bob{to{transform:translateY(-17px)}}
+@keyframes type{0%,100%{transform:scaleX(.15)}60%,82%{transform:scaleX(1)}}
+@keyframes pulse{50%{opacity:.2}}
+@keyframes send{to{stroke-dashoffset:-360}}
+@media(prefers-reduced-motion:no-preference){.float{animation:bob 2s ease-in-out infinite alternate}.line{animation:type 3s ease-in-out infinite;transform-origin:66px 0}.blink{animation:pulse 1.4s infinite}.signal{animation:send 4s linear infinite}}
+</style>
+<g clip-path="url(#frame)" font-family="Arial,Helvetica,sans-serif" fill="#f8faff">
+<rect width="1200" height="392" fill="url(#bg)"/><circle cx="896" cy="216" r="355" fill="url(#glow)"/><rect x="590" width="610" height="392" fill="url(#grid)"/>
+<path class="signal" d="M610 356L1220 204M638 115L1220 -30M758 395L1220 280" stroke="#6defff" stroke-dasharray="56 304" stroke-width="2"/>
+<g font-family="monospace" font-size="22" letter-spacing="2"><text x="59" y="66" fill="#75eaff">~/vivekbadgujar</text><text x="316" y="65" fill="#adb2d2">•  AHMEDABAD, IN</text></g>
+<g font-size="103" font-weight="bold" letter-spacing="-5"><text x="53" y="174">Vivek</text><text x="53" y="268" fill="url(#ice)">Badgujar</text></g>
+<rect class="blink" x="472" y="254" width="46" height="13" fill="#b69aff"/>
+<text x="59" y="341" font-size="27" fill="#e0e6ff">Software Developer  ·  GameOn Founder</text>
+<g transform="translate(700 108) skewY(-12)">
+<rect x="5" y="5" width="366" height="222" rx="17" fill="#5653be"/>
+<rect width="366" height="222" rx="17" fill="#0a0e21" stroke="url(#ice)" stroke-width="4"/>
+<path d="M0 40H366" stroke="#353964" stroke-width="2"/>
+<circle cx="22" cy="21" r="6" fill="#ff7e8c"/><circle cx="42" cy="21" r="6" fill="#ffd37c"/><circle cx="62" cy="21" r="6" fill="#59efbd"/>
+<text x="139" y="27" font-family="monospace" font-size="17" fill="#c3cbef">profile.ts</text>
+<g font-family="monospace" font-size="21"><text x="29" y="78" fill="#c59bff">const <tspan fill="#85e8fa">vivek</tspan> = {</text>
+<text x="61" y="110">web: <tspan fill="#62e9bd">'Next.js'</tspan>,</text>
+<text x="61" y="142">data: <tspan fill="#62e9bd">'Python'</tspan>,</text>
+<text x="29" y="181" fill="#c59bff">}</text></g>
+<rect x="66" y="174" width="142" height="6" rx="3" fill="url(#ice)" class="line"/>
+<path d="M0 222H370L446 269H76Z" fill="#a19dff"/><path d="M76 269H446Q442 278 430 278H84Q76 278 66 272L0 231V222Z" fill="#575ac2"/>
+<g transform="translate(44 230) skewX(58)"><rect x="0" y="0" width="19" height="5" fill="#343669"/><rect x="22" y="0" width="19" height="5" fill="#343669"/><rect x="44" y="0" width="19" height="5" fill="#343669"/><rect x="66" y="0" width="19" height="5" fill="#343669"/><rect x="88" y="0" width="19" height="5" fill="#343669"/><rect x="110" y="0" width="19" height="5" fill="#343669"/><rect x="132" y="0" width="19" height="5" fill="#343669"/><rect x="154" y="0" width="19" height="5" fill="#343669"/><rect x="176" y="0" width="19" height="5" fill="#343669"/><rect x="198" y="0" width="19" height="5" fill="#343669"/><rect x="220" y="0" width="19" height="5" fill="#343669"/><rect x="242" y="0" width="19" height="5" fill="#343669"/><rect x="264" y="0" width="19" height="5" fill="#343669"/><rect x="0" y="7" width="19" height="5" fill="#343669"/><rect x="22" y="7" width="19" height="5" fill="#343669"/><rect x="44" y="7" width="19" height="5" fill="#343669"/><rect x="66" y="7" width="19" height="5" fill="#343669"/><rect x="88" y="7" width="19" height="5" fill="#343669"/><rect x="110" y="7" width="19" height="5" fill="#343669"/><rect x="132" y="7" width="19" height="5" fill="#343669"/><rect x="154" y="7" width="19" height="5" fill="#343669"/><rect x="176" y="7" width="19" height="5" fill="#343669"/><rect x="198" y="7" width="19" height="5" fill="#343669"/><rect x="220" y="7" width="19" height="5" fill="#343669"/><rect x="242" y="7" width="19" height="5" fill="#343669"/><rect x="264" y="7" width="19" height="5" fill="#343669"/><rect x="0" y="14" width="19" height="5" fill="#343669"/><rect x="22" y="14" width="19" height="5" fill="#343669"/><rect x="44" y="14" width="19" height="5" fill="#343669"/><rect x="66" y="14" width="19" height="5" fill="#343669"/><rect x="88" y="14" width="19" height="5" fill="#343669"/><rect x="110" y="14" width="19" height="5" fill="#343669"/><rect x="132" y="14" width="19" height="5" fill="#343669"/><rect x="154" y="14" width="19" height="5" fill="#343669"/><rect x="176" y="14" width="19" height="5" fill="#343669"/><rect x="198" y="14" width="19" height="5" fill="#343669"/><rect x="220" y="14" width="19" height="5" fill="#343669"/><rect x="242" y="14" width="19" height="5" fill="#343669"/><rect x="264" y="14" width="19" height="5" fill="#343669"/><rect x="100" y="24" width="86" height="10" rx="3" fill="#696ed7"/></g></g>
+<g class="float"><g transform="translate(1010 168) rotate(9)"><rect width="132" height="98" rx="20" fill="#281e54" stroke="#cdaaff" stroke-width="3"/><path d="M43 31L23 49 43 67M89 31L109 49 89 67M75 21L57 77" stroke="#d5bcff" stroke-width="8" fill="none" stroke-linecap="round"/></g></g>
+<g class="float" style="animation-delay:-1.8s"><g transform="translate(642 230) rotate(-10)"><rect width="109" height="85" rx="18" fill="#122846" stroke="#5bf3ef" stroke-width="3"/><path d="M22 23L44 43 22 63M54 62H85" stroke="#70fbf0" fill="none" stroke-width="8"/></g></g>
+</g></svg>

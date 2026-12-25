@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="624 -4 596 340" preserveAspectRatio="xMidYMid slice" width="448" height="256">
+<title>GameOn Esports — competitive BGMI tournaments in India</title>
+<defs>
+<linearGradient id="bg"><stop stop-color="#080c21"/><stop offset=".48" stop-color="#141434"/><stop offset="1" stop-color="#322565"/></linearGradient>
+<linearGradient id="gold" x2="1" y2=".45"><stop stop-color="#ff805d"/><stop offset=".45" stop-color="#ffcd86"/><stop offset=".6" stop-color="#fff3bb"/><stop offset="1" stop-color="#f57647"/></linearGradient>
+<radialGradient id="a"><stop stop-color="#ac75ff" stop-opacity=".78"/><stop offset="1" stop-color="#7249ff" stop-opacity="0"/></radialGradient>
+<clipPath id="r"><rect width="1200" height="340" rx="23"/></clipPath>
+</defs>
+<style>
+@keyframes hover{to{transform:translateY(-30px)}}@keyframes dash{to{stroke-dashoffset:-240}}@keyframes light{to{opacity:.35}}
+@media(prefers-reduced-motion:no-preference){.cup{animation:hover 1.15s ease-in-out infinite alternate}.race{animation:dash 1.6s linear infinite}.stars{animation:light 1.8s ease-in-out infinite alternate}}
+@keyframes orbit{from{transform:translate(110px,0)}25%{transform:translate(0,24px)}50%{transform:translate(-110px,0)}75%{transform:translate(0,-24px)}to{transform:translate(110px,0)}}
+@keyframes beam{from{transform:translateX(-400px)}to{transform:translateX(400px)}}
+@media(prefers-reduced-motion:no-preference){.orb{animation:orbit 2s linear infinite}.beam{animation:beam 2.7s linear infinite}}
+</style>
+<g clip-path="url(#r)">
+<rect width="1200" height="340" fill="url(#bg)"/>
+<circle cx="926" cy="149" r="305" fill="url(#a)"/>
+<path d="M765 0 555 340H700L910 0M1150 0 940 340H1050L1260 0" fill="#fff" opacity=".04"/>
+<g stroke="#c6abff" fill="none">
+<path d="M790 0 580 340M1110 0 900 340M1240 0 1030 340" opacity=".22"/>
+<path class="race" d="M790 0 580 340M1110 0 900 340M1240 0 1030 340" stroke-dasharray="33 207" stroke-width="3"/>
+<ellipse cx="922" cy="284" rx="172" ry="27" opacity=".55"/>
+<ellipse cx="922" cy="284" rx="147" ry="20" stroke-width="4" stroke-dasharray="80 40" class="race"/>
+<ellipse cx="922" cy="284" rx="101" ry="12" fill="#c891ff" opacity=".4"/></g>
+<g class="orb"><circle cx="922" cy="284" r="16" fill="#fff" opacity=".25"/><circle cx="922" cy="284" r="8" fill="#fff9bd"/></g><g class="cup">
+<path d="M852 90H799Q804 173 891 178M992 90H1045Q1040 173 953 178" stroke="url(#gold)" fill="none" stroke-width="16"/>
+<path fill="url(#gold)" d="M839 59H1005L987 147Q974 190 934 201L930 223 975 240V253H869V240L914 223 910 201Q870 190 857 147Z"/>
+<path fill="#a43d48" opacity=".48" d="M839 59H871L885 148 916 201Q869 186 857 147ZM1005 59H987L965 151 934 201Q974 190 987 147Z"/>
+<path fill="#fff3cf" d="M834 53H1010V66H834Z"/>
+<path fill="#482349" d="M922 81 934 106 963 110 942 130 947 158 922 145 897 158 902 130 881 110 910 106Z"/>
+</g>
+<path class="stars" fill="#fff6d3" d="M757 119l5 15 15 5-15 5-5 15-5-15-15-5 15-5ZM1080 39l4 13 13 4-13 4-4 13-4-13-13-4 13-4ZM1053 187l7 21 21 7-21 7-7 21-7-21-21-7 21-7Z"/>
+</g></svg>
