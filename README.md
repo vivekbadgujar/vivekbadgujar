@@ -1,14 +1,37 @@
-![Vivek Badgujar — Web Developer in Ahmedabad, India](./orbit.svg)
+![Vivek Badgujar • Full-stack developer exploring AI and machine learning in Ahmedabad, India](./dusk.svg)
 
-I build web apps in JavaScript and TypeScript. I like working on interfaces where the next step is clear, whether you're checking off a habit or looking up an item in stock.
+I'm a Computer Science student at **Indus University**. I’m building **GameOn** solo because I want college players to experience a proper BGMI tournament, from finding a squad slot to seeing the final standings.
 
-[Connect on LinkedIn ↗](https://www.linkedin.com/in/vivek-badgujar/) · [Browse my repositories ↗](https://github.com/vivekbadgujar?tab=repositories)
+I'm also learning machine learning with **Python**. Right now, I'm working on how to clean data with pandas and make sense of it before training a model.
+
+[LinkedIn](https://www.linkedin.com/in/vivek-badgujar/) · [All repositories](https://github.com/vivekbadgujar?tab=repositories)
 
 ## Selected projects
 
-| Project | Focus | Language |
-| :--- | :--- | :--- |
-| [**GameOn**](https://github.com/vivekbadgujar/GameOn) | Gaming | JavaScript |
-| [**Core Inventory**](https://github.com/vivekbadgujar/core-inventory) | Stock management | JavaScript |
-| [**Habit Tracker**](https://github.com/vivekbadgujar/Habit-Tracekr) | Daily routines | JavaScript |
-| [**OM Finance**](https://github.com/vivekbadgujar/OM-FINANCE) | Finance | TypeScript |
+<p align="center">
+  <a href="https://github.com/vivekbadgujar/GameOn"><img src="./gameon.svg" width="32%" alt="GameOn — BGMI tournaments"></a>
+  <a href="https://github.com/vivekbadgujar/My-Excel-Platform"><img src="./excel.svg" width="32%" alt="Excel Analytics — data visualization"></a>
+  <a href="https://github.com/vivekbadgujar/OM-FINANCE"><img src="./finance.svg" width="32%" alt="OM Finance — finance tools"></a>
+</p>
+
+### [GameOn](https://github.com/vivekbadgujar/GameOn)
+
+Players can register a team, check their slot and get room details before the match. I built the organizer dashboard to manage registrations, broadcast updates and publish results.
+
+`Next.js` `Node.js` `Express` `MongoDB` `Socket.IO`
+
+### [Excel Analytics](https://github.com/vivekbadgujar/My-Excel-Platform)
+
+During my web development internship at **Zidio Development**, I worked on a way to explore spreadsheets in the browser. Users can upload a file, pick columns and turn rows of data into interactive charts.
+
+`Next.js` `Recharts` `SheetJS` `Express` `MongoDB`
+
+### [OM Finance](https://github.com/vivekbadgujar/OM-FINANCE)
+
+I built this for my father's finance consultancy. It brings expense tracking, EMI calculations and document management into one app.
+
+`TypeScript` `Next.js` `Capacitor`
+
+## Beyond the code
+
+I make animated explainers for **Votrecx**. My favourite subjects are everyday questions with surprising answers, like what would happen if one rupee suddenly equalled one dollar.

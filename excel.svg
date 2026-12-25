@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="300" viewBox="0 0 600 300">
+<title>Excel Analytics</title><defs><radialGradient id="a" cy="0%" r="85%"><stop stop-color="#79e3d3" stop-opacity=".34"/><stop offset="1" stop-color="#12122f" stop-opacity="0"/></radialGradient></defs>
+<rect width="600" height="300" rx="24" fill="#12122f"/><rect width="600" height="300" rx="24" fill="url(#a)"/>
+<g stroke="#79e3d3" fill="none" transform="translate(300 96)">
+<ellipse rx="208" ry="39" transform="rotate(-12)" opacity=".42"/><ellipse rx="208" ry="39" transform="rotate(12)" opacity=".42"/>
+<circle r="68" fill="#191932"/><path d="M-40 34H40M-32 20V-7H-18V20ZM-7 20V-30H7V20ZM18 20V-16H32V20Z" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="157" cy="-59" r="6" fill="#79e3d3"/><circle cx="-157" cy="59" r="6" fill="#79e3d3"/></g>
+<g text-anchor="middle"><text x="300" y="229" font-family="Arial,sans-serif" font-size="54" font-weight="bold" fill="#fff8ee">Excel Analytics</text><text x="300" y="272" font-family="monospace" letter-spacing="3" font-size="23" fill="#79e3d3">DATA VISUALIZATION</text></g></svg>

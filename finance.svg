@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="300" viewBox="0 0 600 300">
+<title>OM Finance</title><defs><radialGradient id="a" cy="0%" r="85%"><stop stop-color="#c3a5ff" stop-opacity=".34"/><stop offset="1" stop-color="#12122f" stop-opacity="0"/></radialGradient></defs>
+<rect width="600" height="300" rx="24" fill="#12122f"/><rect width="600" height="300" rx="24" fill="url(#a)"/>
+<g stroke="#c3a5ff" fill="none" transform="translate(300 96)">
+<ellipse rx="208" ry="39" transform="rotate(-12)" opacity=".42"/><ellipse rx="208" ry="39" transform="rotate(12)" opacity=".42"/>
+<circle r="68" fill="#191932"/><path d="M-39-15L0-36 39-15ZM-29-4V22M-10-4V22M10-4V22M29-4V22M-39 34H39" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="157" cy="-59" r="6" fill="#c3a5ff"/><circle cx="-157" cy="59" r="6" fill="#c3a5ff"/></g>
+<g text-anchor="middle"><text x="300" y="229" font-family="Arial,sans-serif" font-size="54" font-weight="bold" fill="#fff8ee">OM Finance</text><text x="300" y="272" font-family="monospace" letter-spacing="3" font-size="23" fill="#c3a5ff">FINANCE TOOLS</text></g></svg>

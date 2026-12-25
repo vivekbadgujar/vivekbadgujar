@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="300" viewBox="0 0 600 300">
+<title>GameOn</title><defs><radialGradient id="a" cy="0%" r="85%"><stop stop-color="#ff996d" stop-opacity=".34"/><stop offset="1" stop-color="#12122f" stop-opacity="0"/></radialGradient></defs>
+<rect width="600" height="300" rx="24" fill="#12122f"/><rect width="600" height="300" rx="24" fill="url(#a)"/>
+<g stroke="#ff996d" fill="none" transform="translate(300 96)">
+<ellipse rx="208" ry="39" transform="rotate(-12)" opacity=".42"/><ellipse rx="208" ry="39" transform="rotate(12)" opacity=".42"/>
+<circle r="68" fill="#191932"/><path d="M-32-34H32V-20Q32 15 0 18Q-32 15-32-20ZM-32-24H-47Q-47 3-22 3M32-24H47Q47 3 22 3M0 18V34M-20 35H20" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="157" cy="-59" r="6" fill="#ff996d"/><circle cx="-157" cy="59" r="6" fill="#ff996d"/></g>
+<g text-anchor="middle"><text x="300" y="229" font-family="Arial,sans-serif" font-size="54" font-weight="bold" fill="#fff8ee">GameOn</text><text x="300" y="272" font-family="monospace" letter-spacing="3" font-size="23" fill="#ff996d">BGMI TOURNAMENTS</text></g></svg>
