@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="544" height="344" viewBox="0 0 544 344"><title>OM Finance</title>
+<style>@keyframes scale{to{transform:scaleY(.5)}}@media(prefers-reduced-motion:no-preference){.bar{transform-origin:0 194px;animation:scale 2s ease-in-out alternate infinite}}</style>
+<defs><linearGradient id="d" x2="0" y2="1"><stop stop-color="#3a2962"/><stop offset="1" stop-color="#10132a"/></linearGradient></defs>
+<rect width="544" height="344" rx="21" fill="url(#d)"/>
+<g fill="none" stroke="#fff" opacity=".09"><ellipse cx="272" cy="128" rx="133" ry="45"/><ellipse cx="272" cy="128" rx="156" ry="56"/><ellipse cx="272" cy="128" rx="179" ry="67"/><ellipse cx="272" cy="128" rx="202" ry="78"/><ellipse cx="272" cy="128" rx="225" ry="89"/><ellipse cx="272" cy="128" rx="248" ry="100"/><ellipse cx="272" cy="128" rx="271" ry="111"/></g>
+<g transform="rotate(-10 274 125)"><rect x="175" y="47" width="180" height="114" rx="14" fill="#d98eff"/><path d="M175 72h180" stroke="#412562" stroke-width="15"/></g><rect x="148" y="80" width="248" height="122" rx="21" fill="#ad91ff"/><rect x="314" y="119" width="93" height="47" rx="14" fill="#47347a"/><circle cx="340" cy="142" r="8" fill="#fff"/><path d="M175 116h47m-47 14h47m-42-14q36 0 24 20-6 9-24 9l30 29" stroke="white" stroke-width="6" fill="none"/>
+<text x="272" y="273" text-anchor="middle" font-family="Arial,sans-serif" font-weight="bold" fill="white" font-size="51" letter-spacing="-2">OM Finance</text>
+<text x="272" y="320" text-anchor="middle" font-family="monospace" fill="#dcc5ff" font-size="24">TypeScript · Capacitor</text></svg>

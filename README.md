@@ -1,37 +1,43 @@
 ![Vivek Badgujar • Full-stack developer exploring AI and machine learning in Ahmedabad, India](./dusk.svg)
 
-I'm a Computer Science student at **Indus University**. I’m building **GameOn** solo because I want college players to experience a proper BGMI tournament, from finding a squad slot to seeing the final standings.
+<p align="center"><a href="https://www.linkedin.com/in/vivek-badgujar/"><strong>LinkedIn ↗</strong></a>　 · 　<a href="https://github.com/vivekbadgujar/GameOn"><strong>GameOn Esports ↗</strong></a>　 · 　<a href="https://github.com/vivekbadgujar?tab=repositories"><strong>All repositories ↗</strong></a></p>
 
-I'm also learning machine learning with **Python**. Right now, I'm working on how to clean data with pandas and make sense of it before training a model.
+### Hi, I'm Vivek 👋
 
-[LinkedIn](https://www.linkedin.com/in/vivek-badgujar/) · [All repositories](https://github.com/vivekbadgujar?tab=repositories)
+I'm a final-year Computer Science student at **Indus University** and the founder of **GameOn Esports**. I build full-stack applications, from real-time tournament dashboards to tools that turn spreadsheets into interactive charts.
 
-## Selected projects
+I'm exploring machine learning with Python and welcome opportunities in **software engineering, data analytics and applied AI**.
+
+[![GameOn Esports — competitive BGMI tournaments in India for solo, duo and squad players](./arena.svg)](https://github.com/vivekbadgujar/GameOn)
+
+### [GameOn Esports](https://github.com/vivekbadgujar/GameOn) · Founder & Developer
+
+GameOn helps grassroots BGMI players in India compete in organized tournaments. After registering, teams can check their slot, get room details and follow the leaderboard. Organizers manage slots, send live updates and publish results from a dedicated dashboard.
+
+**Web & mobile**　Next.js · React Native　 **Backend**　Node.js · Express · MongoDB · Socket.IO
+
+### More projects
 
 <p align="center">
-  <a href="https://github.com/vivekbadgujar/GameOn"><img src="./gameon.svg" width="32%" alt="GameOn — BGMI tournaments"></a>
-  <a href="https://github.com/vivekbadgujar/My-Excel-Platform"><img src="./excel.svg" width="32%" alt="Excel Analytics — data visualization"></a>
-  <a href="https://github.com/vivekbadgujar/OM-FINANCE"><img src="./finance.svg" width="32%" alt="OM Finance — finance tools"></a>
+  <a href="https://github.com/vivekbadgujar/My-Excel-Platform"><img src="./charts.svg" width="32%" alt="Excel Analytics"></a>
+  <a href="https://github.com/vivekbadgujar/OM-FINANCE"><img src="./wallet.svg" width="32%" alt="OM Finance"></a>
+  <a href="https://github.com/vivekbadgujar/core-inventory"><img src="./stock.svg" width="32%" alt="Core Inventory"></a>
 </p>
 
-### [GameOn](https://github.com/vivekbadgujar/GameOn)
+- [**Excel Analytics**](https://github.com/vivekbadgujar/My-Excel-Platform) · Upload a spreadsheet, choose columns and explore the data through interactive charts.
+- [**OM Finance**](https://github.com/vivekbadgujar/OM-FINANCE) · I built this for my family's consultancy to track expenses, calculate EMIs and organize documents.
+- [**Core Inventory**](https://github.com/vivekbadgujar/core-inventory) · Track incoming stock, warehouse locations and outgoing deliveries.
 
-Players can register a team, check their slot and get room details before the match. I built the organizer dashboard to manage registrations, broadcast updates and publish results.
+### My toolkit
 
-`Next.js` `Node.js` `Express` `MongoDB` `Socket.IO`
+![Python, JavaScript, TypeScript, React, Next.js, Node.js, Express, MongoDB, MySQL, Git, Firebase and Postman](https://skillicons.dev/icons?i=python,js,ts,react,nextjs,nodejs,express,mongodb,mysql,git,firebase,postman&theme=dark)
 
-### [Excel Analytics](https://github.com/vivekbadgujar/My-Excel-Platform)
+**Data & ML**　Python · NumPy · pandas · SQL · Machine learning fundamentals  
+**Applications**　JavaScript · TypeScript · React · Next.js · React Native · Tailwind CSS  
+**APIs & databases**　Node.js · Express · REST · Socket.IO · MongoDB · MySQL
 
-During my web development internship at **Zidio Development**, I worked on a way to explore spreadsheets in the browser. Users can upload a file, pick columns and turn rows of data into interactive charts.
+---
 
-`Next.js` `Recharts` `SheetJS` `Express` `MongoDB`
+I also make animated explainers at **Votrecx**, where I turn questions about business and technology into short visual stories.
 
-### [OM Finance](https://github.com/vivekbadgujar/OM-FINANCE)
-
-I built this for my father's finance consultancy. It brings expense tracking, EMI calculations and document management into one app.
-
-`TypeScript` `Next.js` `Capacitor`
-
-## Beyond the code
-
-I make animated explainers for **Votrecx**. My favourite subjects are everyday questions with surprising answers, like what would happen if one rupee suddenly equalled one dollar.
+[Let's connect on LinkedIn ↗](https://www.linkedin.com/in/vivek-badgujar/)
