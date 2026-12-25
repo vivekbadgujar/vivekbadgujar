@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="544" height="344" viewBox="0 0 544 344"><title>Excel Analytics</title>
-<style>@keyframes scale{to{transform:scaleY(.5)}}@media(prefers-reduced-motion:no-preference){.bar{transform-origin:0 194px;animation:scale 2s ease-in-out alternate infinite}}</style>
+<style>@keyframes scale{to{transform:scaleY(.16)}}@media(prefers-reduced-motion:no-preference){.bar{transform-origin:0 194px;animation:scale 1s ease-in-out alternate infinite}}</style>
 <defs><linearGradient id="d" x2="0" y2="1"><stop stop-color="#1a4950"/><stop offset="1" stop-color="#10132a"/></linearGradient></defs>
 <rect width="544" height="344" rx="21" fill="url(#d)"/>
 <g fill="none" stroke="#fff" opacity=".09"><ellipse cx="272" cy="128" rx="133" ry="45"/><ellipse cx="272" cy="128" rx="156" ry="56"/><ellipse cx="272" cy="128" rx="179" ry="67"/><ellipse cx="272" cy="128" rx="202" ry="78"/><ellipse cx="272" cy="128" rx="225" ry="89"/><ellipse cx="272" cy="128" rx="248" ry="100"/><ellipse cx="272" cy="128" rx="271" ry="111"/></g>

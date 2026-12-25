@@ -1,4 +1,4 @@
-![Vivek Badgujar • Full-stack developer exploring AI and machine learning in Ahmedabad, India](./dusk.svg)
+![Vivek Badgujar • Software developer and GameOn founder exploring AI and machine learning in Ahmedabad, India](./skyline.gif)
 
 <p align="center"><a href="https://www.linkedin.com/in/vivek-badgujar/"><strong>LinkedIn ↗</strong></a>　 · 　<a href="https://github.com/vivekbadgujar/GameOn"><strong>GameOn Esports ↗</strong></a>　 · 　<a href="https://github.com/vivekbadgujar?tab=repositories"><strong>All repositories ↗</strong></a></p>
 
