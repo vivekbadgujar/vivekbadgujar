@@ -8,7 +8,7 @@ I'm a final-year Computer Science student at **Indus University** and the founde
 
 I'm exploring machine learning with Python and welcome opportunities in **software engineering, data analytics and applied AI**.
 
-[![GameOn Esports — competitive BGMI tournaments in India for solo, duo and squad players](./arena.svg)](https://github.com/vivekbadgujar/GameOn)
+[![GameOn Esports — competitive BGMI tournaments in India for solo, duo and squad players](./motion/arena.svg)](https://github.com/vivekbadgujar/GameOn)
 
 ### [GameOn Esports](https://github.com/vivekbadgujar/GameOn) · Founder & Developer
 
@@ -19,9 +19,9 @@ GameOn helps grassroots BGMI players in India compete in organized tournaments. 
 ### More projects
 
 <p align="center">
-  <a href="https://github.com/vivekbadgujar/My-Excel-Platform"><img src="./charts.svg" width="32%" alt="Excel Analytics"></a>
-  <a href="https://github.com/vivekbadgujar/OM-FINANCE"><img src="./wallet.svg" width="32%" alt="OM Finance"></a>
-  <a href="https://github.com/vivekbadgujar/core-inventory"><img src="./stock.svg" width="32%" alt="Core Inventory"></a>
+  <a href="https://github.com/vivekbadgujar/My-Excel-Platform"><img src="./motion/charts.svg" width="32%" alt="Excel Analytics"></a>
+  <a href="https://github.com/vivekbadgujar/OM-FINANCE"><img src="./motion/wallet.svg" width="32%" alt="OM Finance"></a>
+  <a href="https://github.com/vivekbadgujar/core-inventory"><img src="./motion/stock.svg" width="32%" alt="Core Inventory"></a>
 </p>
 
 - [**Excel Analytics**](https://github.com/vivekbadgujar/My-Excel-Platform) · Upload a spreadsheet, choose columns and explore the data through interactive charts.
