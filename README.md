@@ -8,6 +8,13 @@ I'm Vivek, a final-year Computer Science student at **Indus University** and the
 
 I like starting with a specific problem. On GameOn, it's getting a squad from registration to the right tournament room on time. For my family's finance consultancy, it was keeping EMI calculations, expenses and documents in one place.
 
+### Experience & certifications
+
+**Web Development Intern (Remote) · Zidio Development** | Jun–Aug 2025
+
+- Completed the Web Development internship (25 June–25 August 2025).
+- Earned a Web Development Internship Completion Certificate and a separate Web Development Training Certificate from Zidio Development.
+
 ### My toolkit　[Try the interactive dock ↗](https://vivekbadgujar.github.io/vivekbadgujar/#toolkit)
 
 [![Python, JavaScript, TypeScript, React, Next.js, Node.js, Express, MongoDB, MySQL, Git, Firebase and Postman](./docs/toolkit.svg)](https://vivekbadgujar.github.io/vivekbadgujar/#toolkit)
