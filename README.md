@@ -8,13 +8,26 @@ I'm Vivek, a final-year Computer Science student at **Indus University** and the
 
 I like starting with a specific problem. On GameOn, it's getting a squad from registration to the right tournament room on time. For my family's finance consultancy, it was keeping EMI calculations, expenses and documents in one place.
 
-### Experience & certifications
+### Work experience
+
+**Data Analytics Intern (In-office) · Radhe Infotech, Ahmedabad** | Jun–Aug 2026
+
+- Two-month internship role focused on data preparation, analysis, reporting and visualization.
 
 **Web Development Intern (Remote) · Zidio Development** | Jun–Aug 2025
 
 - Completed the two-month Web Development internship and training program (25 June–25 August 2025).
 - Worked with a team on an Excel analytics platform and gained exposure to responsive web interfaces, frontend/backend integration, database-backed applications, testing, and debugging.
 - Earned separate Web Development Internship Completion and Training Certificates from Zidio Development.
+
+### Certifications & training
+
+- **Web Development Internship Completion Certificate** — Zidio Development
+- **Web Development Training Certificate** — Zidio Development
+- **Artificial Intelligence for Beginners** — HP LIFE
+- **Software Engineering Virtual Experience Program** — Goldman Sachs
+- **Data Analytics Virtual Experience Program** — Deloitte
+- **Python Programming Language** — Udemy
 
 ### My toolkit　[Try the interactive dock ↗](https://vivekbadgujar.github.io/vivekbadgujar/#toolkit)
 
