@@ -12,8 +12,9 @@ I like starting with a specific problem. On GameOn, it's getting a squad from re
 
 **Web Development Intern (Remote) · Zidio Development** | Jun–Aug 2025
 
-- Completed the Web Development internship (25 June–25 August 2025).
-- Earned a Web Development Internship Completion Certificate and a separate Web Development Training Certificate from Zidio Development.
+- Completed the two-month Web Development internship and training program (25 June–25 August 2025).
+- Worked with a team on an Excel analytics platform and gained exposure to responsive web interfaces, frontend/backend integration, database-backed applications, testing, and debugging.
+- Earned separate Web Development Internship Completion and Training Certificates from Zidio Development.
 
 ### My toolkit　[Try the interactive dock ↗](https://vivekbadgujar.github.io/vivekbadgujar/#toolkit)
 
